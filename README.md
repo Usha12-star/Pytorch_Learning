@@ -63,7 +63,7 @@ flower-recognition/
 │   ├── model/
 │   ├── split_data/
 │   ├── train/
-│   
+│   |__ model_test.py
 │
 ├── requirements.txt
 ├── README.md
