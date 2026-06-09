@@ -1,0 +1,28 @@
+# =====================
+# DATA CONFIG
+# =====================
+data:
+  data_dir: /flower_classification/raw_data
+  image_size: 800
+  batch_size: 4
+
+# =====================
+# MODEL CONFIG
+# =====================
+model:
+  name: SimpleCNN
+
+# =====================
+# TRAINING CONFIG
+# =====================
+training:
+  epochs: 20
+  learning_rate: 0.001
+  patience: 3
+  device: cpu
+
+# =====================
+# EXPERIMENT CONFIG
+# =====================
+experiment:
+  name: baseline_yaml_run
