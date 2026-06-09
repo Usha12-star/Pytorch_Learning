@@ -7,8 +7,8 @@ raw_dir = "raw_data"
 output_dir = "data"
 
 train_ratio = 0.7
-val_ratio = 0.2
-test_ratio = 0.1
+val_ratio = 0.15
+test_ratio = 0.15
 
 random.seed(42)
 
