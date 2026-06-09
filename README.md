@@ -38,7 +38,7 @@ Each class contains approximately **800 images**. The photographs are not high r
 | 🌷 Tulip     | Tulip flowers     |
 | 🌹 Rose      | Rose flowers      |
 | 🌻 Sunflower | Sunflower flowers |
-| 🌼 Dandelion | Dandelion flowers |
+| 🏵️ Dandelion | Dandelion flowers |
 
 The dataset provides a **multi-class image classification** task for evaluating deep learning models.
 
