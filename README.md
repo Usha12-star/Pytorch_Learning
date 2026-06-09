@@ -49,25 +49,21 @@ The dataset provides a **multi-class image classification** task for evaluating 
 ```text
 flower-recognition/
 │
-├── config/                 # Experiment configurations
-│   └── experiment.yaml
+├── config.yaml               # Experiment configurations.yaml
 │
 ├── data/                   # Dataset directory
 │
-├── notebooks/              # Exploratory analysis and visualization
 │
 ├── scripts/                # Training and evaluation scripts
 │   ├── train.py
 │   └── evaluate.py
 │
 ├── src/                    # Source code
-│   ├── datasets/
-│   ├── models/
-│   ├── training/
-│   ├── utils/
-│   └── transforms/
-│
-├── outputs/                # Saved models and results
+│   ├── dataset/
+│   ├── model/
+│   ├── split_data/
+│   ├── train/
+│   
 │
 ├── requirements.txt
 ├── README.md
